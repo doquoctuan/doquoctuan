@@ -1,4 +1,4 @@
-### Hello Quoc Tuan Do, I'm a backend developer and use C# on most of my projects.
+### I'm Tuan Do
 
 <hr class="rounded" >
 
